@@ -1,5 +1,5 @@
 NXP Software Content Register
-Outgoing License: LA_OPT_NXP_Software_License v63 May 2025 clause 2.3
+Outgoing License: LA_OPT_NXP_Software_License v65 Oct 2026 clause 2.3
 License File:     LA_OPT_NXP_Software_License.pdf
 --------------------------------------------
 Outgoing License:          Apache Version 2.0

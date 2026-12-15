@@ -24,8 +24,6 @@ BOARD_KERNEL_CMDLINE += androidboot.vbmeta.digest=cc85f61bf00786cd090dc89c0dcd11
 
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := vendor/nxp/SNxxx/framework_compatibility_matrix.xml
 
-PRODUCT_MANIFEST_FILES += packages/apps/SecureElement/secure_element-service.xml
-
 DEVICE_MANIFEST_FILE += vendor/nxp/SNxxx/manifest.xml
 
 ifneq ($(SE_ENABLED),FALSE)

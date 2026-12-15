@@ -99,27 +99,27 @@ PRODUCT_SOONG_NAMESPACES += hardware/nxp/keymint/generic
 PRODUCT_SOONG_NAMESPACES += hardware/nxp/weaver/generic
 
 # ADD keymint hal for SN220, SN300
-PRODUCT_PACKAGES += \
-android.hardware.security.keymint3-service.strongbox.nxp \
-android.hardware.security.keymint4-service.strongbox.nxp \
-se_update_agent.nxp
+#PRODUCT_PACKAGES += \
+#android.hardware.security.keymint3-service.strongbox.nxp \
+#android.hardware.security.keymint4-service.strongbox.nxp \
+#se_update_agent.nxp
 
 # ADD weaver hal for SN220, SN300
-PRODUCT_PACKAGES += \
-    android.hardware.weaver2-service.nxp \
-    android.hardware.weaver3-service.nxp
+#PRODUCT_PACKAGES += \
+#    android.hardware.weaver2-service.nxp \
+#    android.hardware.weaver3-service.nxp
 
-ifeq ($(KM_VER_DEFAULT),KM300)
-PRODUCT_PACKAGES += \
-android.hardware.security.keymint3-service.strongbox.nxp.xml \
-android.hardware.security.keymint3-service.strongbox.nxp.rc \
-android.hardware.security.sharedsecret-service.strongbox3.nxp.xml
-else
-PRODUCT_PACKAGES += \
-android.hardware.security.keymint4-service.strongbox.nxp.xml \
-android.hardware.security.keymint4-service.strongbox.nxp.rc \
-android.hardware.security.sharedsecret-service.strongbox4.nxp.xml
-endif #KM_VER_DEFAULT
+#ifeq ($(KM_VER_DEFAULT),KM300)
+#PRODUCT_PACKAGES += \
+#android.hardware.security.keymint3-service.strongbox.nxp.xml \
+#android.hardware.security.keymint3-service.strongbox.nxp.rc \
+#android.hardware.security.sharedsecret-service.strongbox3.nxp.xml
+#else
+#PRODUCT_PACKAGES += \
+#android.hardware.security.keymint4-service.strongbox.nxp.xml \
+#android.hardware.security.keymint4-service.strongbox.nxp.rc \
+#android.hardware.security.sharedsecret-service.strongbox4.nxp.xml
+#endif #KM_VER_DEFAULT
 
 endif
 

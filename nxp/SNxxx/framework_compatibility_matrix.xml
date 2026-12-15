@@ -55,4 +55,12 @@
             <instance>default</instance>
         </interface>
     </hal>
+    <hal format="aidl" optional="true">
+        <name>android.hardware.power.stats</name>
+        <version>2</version>
+        <interface>
+            <name>IPowerStats</name>
+            <instance>nxp_nfc</instance>
+        </interface>
+    </hal>
 </compatibility-matrix>

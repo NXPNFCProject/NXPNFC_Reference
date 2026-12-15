@@ -22,6 +22,10 @@ set_prop(hal_nfc, vendor_nfc_uicc2HciParam3_prop)
 get_prop(hal_nfc, vendor_nfc_uiccHciCeParams_prop)
 set_prop(hal_nfc, vendor_nfc_uiccHciCeParams_prop)
 
+# WLC power throttle persist property
+get_prop(hal_nfc, vendor_nfc_wlc_throttle_prop)
+set_prop(hal_nfc, vendor_nfc_wlc_throttle_prop)
+
 allow hal_nfc_default nxpese_hwservice:hwservice_manager find;
 allow hal_nfc_default nxpnfc_hwservice:hwservice_manager { find add };
 allow hal_nfc_default vendor_hal_nxpnfc_service:service_manager { find add };

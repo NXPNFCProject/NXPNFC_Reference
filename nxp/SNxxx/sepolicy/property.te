@@ -12,3 +12,5 @@ vendor_internal_prop(vendor_nfc_uicc2HciParam2_prop)
 vendor_internal_prop(vendor_nfc_uicc2HciParam3_prop)
 
 vendor_internal_prop(vendor_nfc_uiccHciCeParams_prop)
+
+vendor_internal_prop(vendor_nfc_wlc_throttle_prop)

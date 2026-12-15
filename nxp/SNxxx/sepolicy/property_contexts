@@ -18,3 +18,5 @@ persist.vendor.nfc.nxp.uicc2HciParams3    u:object_r:vendor_nfc_uicc2HciParam3_p
 persist.vendor.nfc.nxp.uiccHciCeParams    u:object_r:vendor_nfc_uiccHciCeParams_prop:s0
 
 persist.vendor.nfc.nxp.lx_debug_mask      u:object_r:vendor_nfc_prop:s0
+
+persist.vendor.nfc.wlc_throttle_param    u:object_r:vendor_nfc_wlc_throttle_prop:s0
